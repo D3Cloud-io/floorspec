@@ -9,6 +9,8 @@ interoperably.
 
 > **Status: 0.x Draft.** No compatibility promise until 1.0.
 
+Coding agents: read [AGENTS.md](AGENTS.md).
+
 | Specification | What it defines |
 |---|---|
 | [Floorspec Core](spec/core/) | the document, kinds, units, geometry semantics, invariants, extensions |
